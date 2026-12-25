@@ -1,9 +1,3 @@
-<p align="center">
-  <a href="https://t.me/idgf1337">
-    <img src="https://img.shields.io/badge/Telegram-Contact-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-</p>
-
 # Preview
 
 <p align="center">
@@ -20,3 +14,8 @@
 - tldextract
 
 # Contact
+<p align="center">
+  <a href="https://t.me/idgf1337">
+    <img src="https://img.shields.io/badge/Telegram-Contact-blue?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+</p>
